@@ -1,0 +1,169 @@
+.tx-queue {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  width: 320px;
+  background: rgba(15, 23, 42, 0.98);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 1rem;
+  z-index: 999;
+  backdrop-filter: blur(10px);
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tx-queue-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.tx-queue-header h4 {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #f8fafc;
+}
+
+.clear-btn {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #94a3b8;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.7rem;
+  border-radius: 4px;
+  cursor: pointer;
+  box-shadow: none;
+}
+
+.clear-btn:hover {
+  border-color: rgba(255, 255, 255, 0.4);
+  color: #f8fafc;
+  transform: none;
+}
+
+.tx-queue-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.tx-queue-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  border-left: 3px solid transparent;
+}
+
+.tx-queue-item.pending {
+  border-left-color: #f59e0b;
+}
+
+.tx-queue-item.processing {
+  border-left-color: #3b82f6;
+  animation: pulse 1.5s infinite;
+}
+
+.tx-queue-item.success {
+  border-left-color: #10b981;
+}
+
+.tx-queue-item.failed {
+  border-left-color: #ef4444;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.tx-queue-icon {
+  font-size: 1.1rem;
+}
+
+.tx-queue-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.tx-queue-name {
+  display: block;
+  font-size: 0.8rem;
+  color: #f8fafc;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tx-queue-error {
+  display: block;
+  font-size: 0.7rem;
+  color: #ef4444;
+  margin-top: 0.25rem;
+}
+
+.tx-queue-status {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.tx-queue-remove {
+  width: 20px;
+  height: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 4px;
+  color: #94a3b8;
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: none;
+}
+
+.tx-queue-remove:hover {
+  background: rgba(239, 68, 68, 0.2);
+  color: #ef4444;
+  transform: none;
+}
+
+/* Light theme */
+.light-theme .tx-queue {
+  background: rgba(255, 255, 255, 0.98);
+  border-color: rgba(0, 0, 0, 0.1);
+}
+
+.light-theme .tx-queue-header h4 {
+  color: #1e293b;
+}
+
+.light-theme .tx-queue-item {
+  background: rgba(0, 0, 0, 0.03);
+}
+
+.light-theme .tx-queue-name {
+  color: #1e293b;
+}
+

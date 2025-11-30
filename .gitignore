@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+target/
+*.wasm
+
+# Environment files (contains sensitive data)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Cache
+.cache/
+.vite/
+
+# Test coverage
+coverage/
+
+# Rust/Cargo
+target/
+Cargo.lock
+**/*.rs.bk
+
+# Temporary files
+*.tmp
+*.temp
+
+# Development/Internal notes (not for public)
+CLEAN_START.md
+FINAL_RESET.md

@@ -1,0 +1,257 @@
+.activity-log {
+  background: linear-gradient(135deg, rgba(30, 41, 59, 0.9) 0%, rgba(15, 23, 42, 0.95) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+
+.activity-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.activity-header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #f8fafc;
+}
+
+.activity-filters {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  color: #94a3b8;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: none;
+}
+
+.filter-btn:hover {
+  border-color: rgba(255, 255, 255, 0.2);
+  color: #f8fafc;
+  transform: none;
+}
+
+.filter-btn.active {
+  background: rgba(99, 102, 241, 0.2);
+  border-color: rgba(99, 102, 241, 0.5);
+  color: #a5b4fc;
+}
+
+.activity-log-empty {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.activity-log-empty .empty-icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 1rem;
+  opacity: 0.5;
+}
+
+.activity-log-empty p {
+  color: #94a3b8;
+  margin-bottom: 0.5rem;
+}
+
+.activity-log-empty .empty-hint {
+  font-size: 0.8rem;
+  color: #64748b;
+}
+
+.activity-timeline {
+  position: relative;
+  padding-left: 2rem;
+}
+
+.activity-item {
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+
+.activity-line {
+  position: absolute;
+  left: -1.5rem;
+  top: 2.5rem;
+  width: 2px;
+  height: calc(100% + 1.5rem);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.activity-marker {
+  position: absolute;
+  left: -2rem;
+  top: 0;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  border: 3px solid rgba(15, 23, 42, 0.95);
+  z-index: 1;
+}
+
+.activity-content {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  padding: 1rem;
+  border-left: 3px solid transparent;
+  transition: all 0.2s;
+}
+
+.activity-content:hover {
+  background: rgba(0, 0, 0, 0.3);
+  border-left-color: rgba(99, 102, 241, 0.5);
+}
+
+.activity-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  cursor: pointer;
+}
+
+.activity-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.activity-info h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.95rem;
+  color: #f8fafc;
+}
+
+.activity-meta {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.activity-actor {
+  font-weight: 600;
+}
+
+.activity-time {
+  color: #94a3b8;
+}
+
+.activity-amount {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #fcd34d;
+  white-space: nowrap;
+}
+
+.expand-icon {
+  color: #64748b;
+  font-size: 0.8rem;
+  margin-left: auto;
+}
+
+.activity-details {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  animation: slideDown 0.2s ease;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.activity-details p {
+  margin: 0 0 0.75rem 0;
+  font-size: 0.9rem;
+  color: #e2e8f0;
+  line-height: 1.6;
+}
+
+.activity-metadata {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+}
+
+.metadata-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+}
+
+.metadata-label {
+  color: #94a3b8;
+}
+
+.metadata-value {
+  color: #f8fafc;
+  font-weight: 600;
+}
+
+.metadata-value.mono {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+}
+
+/* Light theme */
+.light-theme .activity-log {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 250, 252, 0.98) 100%);
+  border-color: rgba(0, 0, 0, 0.1);
+}
+
+.light-theme .activity-header h3 {
+  color: #1e293b;
+}
+
+.light-theme .activity-content {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.light-theme .activity-info h4 {
+  color: #1e293b;
+}
+
+.light-theme .activity-details p {
+  color: #334155;
+}
+
+@media (max-width: 640px) {
+  .activity-timeline {
+    padding-left: 1.5rem;
+  }
+  
+  .activity-marker {
+    left: -1.5rem;
+    width: 2rem;
+    height: 2rem;
+    font-size: 0.85rem;
+  }
+  
+  .activity-header-row {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+

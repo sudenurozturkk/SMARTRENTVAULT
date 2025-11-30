@@ -1,0 +1,406 @@
+.eviction-request-view {
+  background: linear-gradient(135deg, rgba(30, 41, 59, 0.9) 0%, rgba(15, 23, 42, 0.95) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+
+.request-header {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.request-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.request-title h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #f8fafc;
+}
+
+.status-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.status-badge.pending {
+  background: rgba(245, 158, 11, 0.2);
+  color: #fcd34d;
+}
+
+.status-badge.accepted {
+  background: rgba(16, 185, 129, 0.2);
+  color: #6ee7b7;
+}
+
+.status-badge.rejected {
+  background: rgba(239, 68, 68, 0.2);
+  color: #fca5a5;
+}
+
+.status-badge.disputed {
+  background: rgba(139, 92, 246, 0.2);
+  color: #c4b5fd;
+}
+
+.request-date {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.request-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.request-section {
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+}
+
+.request-section h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.9rem;
+  color: #94a3b8;
+  font-weight: 600;
+}
+
+.reason-label {
+  margin: 0;
+  font-size: 1rem;
+  color: #f8fafc;
+  font-weight: 600;
+}
+
+.request-message {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #e2e8f0;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.eviction-date {
+  margin: 0;
+  font-size: 1rem;
+  color: #fcd34d;
+  font-weight: 600;
+}
+
+.ai-analysis {
+  padding: 1.5rem;
+  background: rgba(99, 102, 241, 0.1);
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  border-radius: 12px;
+}
+
+.analysis-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.analysis-header h4 {
+  margin: 0;
+  font-size: 1rem;
+  color: #f8fafc;
+}
+
+.legality-score {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.score-badge {
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.score-badge.low {
+  background: rgba(16, 185, 129, 0.2);
+  color: #6ee7b7;
+}
+
+.score-badge.medium {
+  background: rgba(245, 158, 11, 0.2);
+  color: #fcd34d;
+}
+
+.score-badge.high {
+  background: rgba(239, 68, 68, 0.2);
+  color: #fca5a5;
+}
+
+.risk-level {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.risk-level.low {
+  color: #6ee7b7;
+}
+
+.risk-level.medium {
+  color: #fcd34d;
+}
+
+.risk-level.high {
+  color: #fca5a5;
+}
+
+.analysis-result {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.legality-status {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.legality-status.legal {
+  background: rgba(16, 185, 129, 0.2);
+  color: #6ee7b7;
+}
+
+.legality-status.illegal {
+  background: rgba(239, 68, 68, 0.2);
+  color: #fca5a5;
+}
+
+.status-icon {
+  font-size: 1.25rem;
+}
+
+.legal-basis {
+  padding: 0.75rem;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  font-size: 0.85rem;
+  color: #e2e8f0;
+}
+
+.legal-basis strong {
+  color: #f8fafc;
+}
+
+.rights-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.rights-column h5 {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.9rem;
+  color: #f8fafc;
+}
+
+.rights-column ul {
+  margin: 0;
+  padding-left: 1.25rem;
+  list-style: none;
+}
+
+.rights-column li {
+  margin-bottom: 0.5rem;
+  font-size: 0.85rem;
+  color: #e2e8f0;
+  line-height: 1.5;
+  position: relative;
+}
+
+.rights-column li::before {
+  content: '•';
+  position: absolute;
+  left: -1rem;
+  color: #94a3b8;
+}
+
+.recommendations {
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+}
+
+.recommendations h5 {
+  margin: 0 0 0.75rem 0;
+  font-size: 0.9rem;
+  color: #f8fafc;
+}
+
+.recommendations ul {
+  margin: 0;
+  padding-left: 1.25rem;
+  list-style: none;
+}
+
+.recommendations li {
+  margin-bottom: 0.5rem;
+  font-size: 0.85rem;
+  color: #e2e8f0;
+  line-height: 1.5;
+  position: relative;
+}
+
+.recommendations li::before {
+  content: '💡';
+  position: absolute;
+  left: -1.25rem;
+}
+
+.tenant-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  flex: 1;
+  min-width: 120px;
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.accept-btn {
+  background: rgba(16, 185, 129, 0.2);
+  color: #6ee7b7;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.accept-btn:hover:not(:disabled) {
+  background: rgba(16, 185, 129, 0.3);
+  transform: translateY(-2px);
+}
+
+.reject-btn {
+  background: rgba(239, 68, 68, 0.2);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.reject-btn:hover:not(:disabled) {
+  background: rgba(239, 68, 68, 0.3);
+  transform: translateY(-2px);
+}
+
+.dispute-btn {
+  background: rgba(139, 92, 246, 0.2);
+  color: #c4b5fd;
+  border: 1px solid rgba(139, 92, 246, 0.3);
+}
+
+.dispute-btn:hover:not(:disabled) {
+  background: rgba(139, 92, 246, 0.3);
+  transform: translateY(-2px);
+}
+
+.action-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Light theme */
+.light-theme .eviction-request-view {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 250, 252, 0.98) 100%);
+  border-color: rgba(0, 0, 0, 0.1);
+}
+
+.light-theme .request-header {
+  border-bottom-color: rgba(0, 0, 0, 0.1);
+}
+
+.light-theme .request-title h3 {
+  color: #1e293b;
+}
+
+.light-theme .request-date {
+  color: #64748b;
+}
+
+.light-theme .request-section {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.light-theme .request-section h4 {
+  color: #64748b;
+}
+
+.light-theme .reason-label,
+.light-theme .request-message {
+  color: #334155;
+}
+
+.light-theme .ai-analysis {
+  background: rgba(99, 102, 241, 0.05);
+  border-color: rgba(99, 102, 241, 0.2);
+}
+
+.light-theme .analysis-header h4 {
+  color: #1e293b;
+}
+
+.light-theme .legal-basis {
+  background: rgba(0, 0, 0, 0.02);
+  color: #334155;
+}
+
+.light-theme .rights-column h5 {
+  color: #1e293b;
+}
+
+.light-theme .rights-column li {
+  color: #334155;
+}
+
+.light-theme .recommendations {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.light-theme .recommendations h5 {
+  color: #1e293b;
+}
+
+.light-theme .recommendations li {
+  color: #334155;
+}
+
+@media (max-width: 640px) {
+  .rights-section {
+    grid-template-columns: 1fr;
+  }
+  
+  .tenant-actions {
+    flex-direction: column;
+  }
+  
+  .action-btn {
+    width: 100%;
+  }
+}
+
