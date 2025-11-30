@@ -51,3 +51,9 @@ Cargo.lock
 # Development/Internal notes (not for public)
 CLEAN_START.md
 FINAL_RESET.md
+GITHUB_DEPLOY.md
+
+# Unnecessary files
+frontend/image.png
+package-lock.json
+contract/package-lock.json
